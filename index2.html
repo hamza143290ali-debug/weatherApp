@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather APP</title>
+    <link rel="stylesheet" href="./style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+</head>
+<body>
+    <!-- this is the main container -->
+    <div class="container">
+        <!-- search box div 1-->
+        <div class="searchBox">
+            <input type="search" class="inputbox" placeholder="Enter city name....">
+            <button class="fa-solid fa-magnifying-glass mg-glass"></button>
+        </div>
+        <!-- **************************************end -->
+        <!-- image changing div -->
+          <div class="imagesDiv">
+            <!-- image -->
+            <div class="imageBox">
+                <img src="./assets/404.png" class="image">
+            </div>
+            <!-- temeperature -->
+            <p class="temperature">0<sup>ºC</sup></p>
+            <!-- description -->
+             <p class="description">Error!</p>
+         </div>  
+         <!-- *******************************************end -->
+         <!-- humidity and windspeed div -->
+           <div class="footer">
+            <!-- humidity div1 -->
+              <div class="humidity">
+                <i class="fa-solid fa-droplet h-icon"></i>
+                <span class="iconP">0%</span>
+                <p class="htext">Humidity</p>
+             </div>
+
+             <!-- windspeed div -->
+                 <div class="windspeed">
+            <i class="fa-solid fa-wind w-icon"></i>
+                <span class="iconspeed">0km/h</span>
+                <p class="wText">Windspeed </p>
+             </div>
+             
+          </div>   
+    </div>
+
+    
+    <script src="./script2.js"></script>
+</body>
+</html>

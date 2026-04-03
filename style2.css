@@ -1,0 +1,130 @@
+*{
+    margin:0; 
+    padding:0; 
+    box-sizing:border-box; 
+    font-family:sans-serif; 
+}
+body{
+    background-color:aqua; 
+    display:flex; 
+    justify-content:center; 
+    height:100vh; 
+    align-items:center; 
+}
+.container{
+    max-width:600px; 
+    width:300px;
+    background-color:white; 
+    border-radius:2rem; 
+    padding:1rem; 
+    display:flex; 
+    justify-content:center; 
+    align-items:center; 
+    flex-direction:column; 
+}
+.searchBox{
+    width:100%; 
+    padding:0.3rem; 
+    display:flex; 
+    justify-content:space-between; 
+    align-items:center; 
+}
+.searchBox .inputbox{
+    width:80%; 
+    border:none; 
+    outline:none; 
+    font-size:1.3rem;
+    color:white; 
+    background-color:rgba(34, 235, 235, 0.728); 
+    padding:0.7rem; 
+    border-radius:0.5rem; 
+
+}
+.inputbox::placeholder{
+    color:white; 
+}
+.searchBox .mg-glass{
+    padding:1rem; 
+    width:max-content; 
+    border-radius:50%; 
+    border:none; 
+    outline:none; 
+    background-color:rgba(79, 217, 217, 0.76); 
+    font-size:1rem; 
+    transition-property:all; 
+    transition-timing-function: ease-in;
+    transition-duration: 0.3s;
+    cursor:pointer
+
+}
+.mg-glass:hover{
+    background-color:rgb(50, 174, 174); 
+    color:white; 
+}
+
+/* 2nd part */
+.imagesDiv{ 
+    width:80%; 
+    display:flex; 
+    justify-content:center; 
+    align-items:center; 
+    flex-direction:column; 
+
+}
+
+.imageBox img{
+    width: 60%; 
+    position:relative; 
+    left:2rem;
+}
+
+.temperature{
+    font-size:1.5rem; 
+    font-weight:700; 
+}
+.temperature sup{
+    font-size:1rem; 
+    font-weight:300px; 
+}
+
+.description{
+    font-size:1rem; 
+    text-transform:capitalize; 
+}
+.footer{
+    display:flex; 
+    width:100%; 
+    justify-content:space-between; 
+    padding:2rem; 
+}
+
+
+@media (max-width:310px){
+   .container{
+    padding:0.5rem; 
+    padding-top:1.5rem; 
+    width:85%; 
+   }
+   .searchBox{
+    width:100%; 
+    margin-bottom:1rem; 
+   }
+   .searchBox .inputbox{
+       width:100%; 
+       margin-right:1rem; 
+       font-size:1rem; 
+   }
+
+   .searchBox .mg-glass{
+    padding:0.4rem; 
+    margin-right:1rem; 
+    margin-bottom:0.5rem; 
+
+   }
+   .footer{
+    width:100%; 
+    gap:1rem; 
+    justify-content:center; 
+    text-align:center; 
+   }
+}
